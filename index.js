@@ -53,7 +53,7 @@ app.get("/api/v1/policy", (req, res) => {
   });
 });
 
-app.get("/api/v1/policy/parse", (req, res) => {
+app.post("/api/v1/policy/parse", (req, res) => {
   res.status(200).json({
     policy_number: "AB123456789",
     policy_type: "Motor Comprehensive",
